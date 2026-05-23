@@ -1,0 +1,38 @@
+# macOS
+__MACOSX/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+checkpoints/
+checkpoints_vOriginal/
+
+# Data & model weights (berat)
+data_image/
+*.pth
+*.pt
+*.h5
+*.pkl
+*.bin
+
+# Output results (bisa di-reproduce)
+output/
+
+# Dataset zip
+*.zip
+
+# Annotations (optional, uncomment kalau mau ignore)
+annotations/
+
+# Large files
+*.ckpt
+*.safetensors
+
+crisismmd_datasplit_all/
